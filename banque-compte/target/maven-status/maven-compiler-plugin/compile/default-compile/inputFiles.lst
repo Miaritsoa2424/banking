@@ -1,0 +1,17 @@
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/entities/Utilisateur.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/repository/MvtStatutRepository.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/dto/TransactionDTO.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/repository/CompteRepository.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/repository/StatutRepository.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/entities/TypeTransaction.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/entities/Statut.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/services/CompteServiceRemote.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/repository/TransactionRepository.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/entities/Compte.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/services/CompteServiceBean.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/entities/Transaction.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/services/HelloServiceRemote.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/repository/UtilisateurRepository.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/services/HelloServiceBean.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/repository/TypeTransactionRepository.java
+/home/miaritsoa/ITU/ArchiLog/banque-compte/src/main/java/com/banque/entities/MouvementStatut.java

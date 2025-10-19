@@ -1,0 +1,17 @@
+com/banque/repository/UtilisateurRepository.class
+com/banque/entities/MouvementStatut.class
+com/banque/repository/TypeTransactionRepository.class
+com/banque/repository/CompteRepository.class
+com/banque/entities/Transaction.class
+com/banque/repository/StatutRepository.class
+com/banque/entities/Statut.class
+com/banque/services/CompteServiceBean.class
+com/banque/dto/TransactionDTO.class
+com/banque/repository/TransactionRepository.class
+com/banque/entities/Compte.class
+com/banque/services/CompteServiceRemote.class
+com/banque/entities/TypeTransaction.class
+com/banque/services/HelloServiceRemote.class
+com/banque/entities/Utilisateur.class
+com/banque/repository/MvtStatutRepository.class
+com/banque/services/HelloServiceBean.class
